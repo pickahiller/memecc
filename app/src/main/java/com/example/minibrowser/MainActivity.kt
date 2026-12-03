@@ -35,7 +35,7 @@ import android.widget.Toast
 
 // ---- Konfigurasi ----
 /** Website yang langsung dibuka saat app dimulai. */
-private const val HOME_URL = "https://latihan.id"
+private const val HOME_URL = "https://youtube.com"
 /** true = status bar & tombol navigasi disembunyikan penuh. */
 private const val HIDE_BARS = false
 
